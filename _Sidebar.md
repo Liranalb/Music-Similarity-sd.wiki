@@ -1,4 +1,4 @@
-*  [Home](https://github.com/yeseg11/Music-Similarity-sd/wiki)
+*  [Home](https://github.com/Liranalb/Music-Similarity-sd/wiki)
 
 * First Degree 2020-2021: 
 
